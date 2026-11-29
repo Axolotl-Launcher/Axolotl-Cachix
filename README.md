@@ -12,7 +12,7 @@ then add `"axlmc.cachix.org-1:dmsRJqFQqLMfvRveerHV3DxDCW1wq1N+TX1+dryYWZU="` to 
 
 | Ref | Commit | x86_64-linux | aarch64-linux |
 | --- | --- | :---: | :---: |
-| `v1.11.1` | [`d0eae7ef8a9ef7e8f1da840e0546a258b881c866`](https://github.com/Axolotl-Launcher/Axolotl/commit/d0eae7ef8a9ef7e8f1da840e0546a258b881c866) | ✅ | ✅ |
+| `v1.11.2` | [`a19585bfd99929f198375e4fe5200de11a454a11`](https://github.com/Axolotl-Launcher/Axolotl/commit/a19585bfd99929f198375e4fe5200de11a454a11) | ✅ | ✅ |
 | `v1.11.2-beta.4` | [`7d480a07f14045cb6721636a4b8a8e7610e8d3ce`](https://github.com/Axolotl-Launcher/Axolotl/commit/7d480a07f14045cb6721636a4b8a8e7610e8d3ce) | ✅ | ✅ |
 | `main` | [`a19585bfd99929f198375e4fe5200de11a454a11`](https://github.com/Axolotl-Launcher/Axolotl/commit/a19585bfd99929f198375e4fe5200de11a454a11) | ✅ | ✅ |
 
