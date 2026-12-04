@@ -12,9 +12,9 @@ then add `"axlmc.cachix.org-1:dmsRJqFQqLMfvRveerHV3DxDCW1wq1N+TX1+dryYWZU="` to 
 
 | Ref | Commit | x86_64-linux | aarch64-linux |
 | --- | --- | :---: | :---: |
-| `v1.11.3` | [`ffe414939f1cbc4f664cd500b6d6da2d63c903d1`](https://github.com/Axolotl-Launcher/Axolotl/commit/ffe414939f1cbc4f664cd500b6d6da2d63c903d1) | ❔ | ❔ |
+| `v1.11.3` | [`ffe414939f1cbc4f664cd500b6d6da2d63c903d1`](https://github.com/Axolotl-Launcher/Axolotl/commit/ffe414939f1cbc4f664cd500b6d6da2d63c903d1) | ❓ | ❓ |
 | `v1.11.2-beta.4` | [`7d480a07f14045cb6721636a4b8a8e7610e8d3ce`](https://github.com/Axolotl-Launcher/Axolotl/commit/7d480a07f14045cb6721636a4b8a8e7610e8d3ce) | ✅ | ✅ |
-| `main` | [`cddea66633fd38a07debb1264387949f1d92424f`](https://github.com/Axolotl-Launcher/Axolotl/commit/cddea66633fd38a07debb1264387949f1d92424f) | ❔ | ❔ |
+| `main` | [`cddea66633fd38a07debb1264387949f1d92424f`](https://github.com/Axolotl-Launcher/Axolotl/commit/cddea66633fd38a07debb1264387949f1d92424f) | ❓ | ❓ |
 
 <!-- END CACHED-COMMITS -->
 
