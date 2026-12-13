@@ -14,7 +14,7 @@ then add `"axlmc.cachix.org-1:dmsRJqFQqLMfvRveerHV3DxDCW1wq1N+TX1+dryYWZU="` to 
 | --- | --- | :---: | :---: |
 | `v1.11.4` | [`5070ee0aa4e192cea3fa714bd3d26a4e95786d4b`](https://github.com/Axolotl-Launcher/Axolotl/commit/5070ee0aa4e192cea3fa714bd3d26a4e95786d4b) | ✅ | ✅ |
 | `v1.11.2-beta.4` | [`7d480a07f14045cb6721636a4b8a8e7610e8d3ce`](https://github.com/Axolotl-Launcher/Axolotl/commit/7d480a07f14045cb6721636a4b8a8e7610e8d3ce) | ✅ | ✅ |
-| `main` | [`5070ee0aa4e192cea3fa714bd3d26a4e95786d4b`](https://github.com/Axolotl-Launcher/Axolotl/commit/5070ee0aa4e192cea3fa714bd3d26a4e95786d4b) | ✅ | ✅ |
+| `main` | [`f6b776154aa352ba513dc099b9a0662b69a7783a`](https://github.com/Axolotl-Launcher/Axolotl/commit/f6b776154aa352ba513dc099b9a0662b69a7783a) | ✅ | ✅ |
 
 <!-- END CACHED-COMMITS -->
 
